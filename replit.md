@@ -2,7 +2,18 @@
 
 ## Overview
 
-pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
+pnpm workspace monorepo using TypeScript. Also includes a Python Streamlit AI Health Analyzer app.
+
+## AI Health Analyzer (Python/Streamlit)
+
+Located in `health-analyzer/`. A full-stack AI-powered medical report analyzer.
+
+- **Stack**: Python 3.11, Streamlit, Groq API (LLaMA3-8B)
+- **Run**: `cd health-analyzer && streamlit run main.py --server.port 5000`
+- **Workflow**: "AI Health Analyzer" (port 5000)
+- **Files**: `main.py` (UI), `utils.py` (AI helpers), `.streamlit/config.toml`
+- **Env**: `GROQ_API_KEY` required
+- **Features**: PDF/DOCX/TXT upload, AI summary, risk detection, recommendations, chatbot
 
 ## Stack
 
