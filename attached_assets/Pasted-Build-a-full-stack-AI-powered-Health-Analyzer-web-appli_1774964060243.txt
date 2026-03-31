@@ -1,0 +1,150 @@
+Build a full-stack AI-powered Health Analyzer web application using Python and Streamlit.
+
+🎯 OBJECTIVE
+
+Create an application where users can:
+
+Upload medical reports (PDF, DOCX, TXT)
+Automatically extract and analyze the content
+Get:
+Simple summary 🧠
+Health risk analysis ⚠️
+Personalized diet & lifestyle suggestions 🍎
+Ask a chatbot questions based on their report 💬
+⚙️ TECH STACK (STRICTLY FREE)
+Language: Python 🐍
+UI: Streamlit
+AI API: Groq (LLaMA 3 - 8B)
+File Processing:
+pdfplumber (PDF)
+python-docx (DOCX)
+Visualization:
+matplotlib / plotly
+📄 CORE FEATURES
+1️⃣ File Upload
+Allow users to upload:
+PDF
+DOCX
+TXT
+Display file name and validation message
+2️⃣ Text Extraction
+Extract text from:
+PDF → using pdfplumber
+DOCX → using python-docx
+TXT → direct read
+Combine extracted content into one string
+3️⃣ AI Medical Summary
+Use Groq API with model:
+👉 llama3-8b-8192
+Prompt:
+"Explain this medical report in simple terms for a normal person"
+Output:
+Simple summary
+Key health observations
+4️⃣ Risk Detection System ⚠️
+
+Implement a hybrid system:
+
+Keyword-based detection:
+diabetes → weight 3
+hypertension → weight 4
+cancer → weight 5
+thyroid → weight 2
+cholesterol → weight 2
+Risk calculation:
+Score < 3 → 🟢 Low
+Score 3–7 → 🟡 Medium
+Score > 7 → 🔴 High
+
+Display:
+
+Risk level
+Detected conditions
+5️⃣ AI Recommendations 🍎
+
+Generate using AI:
+
+Foods to eat
+Foods to avoid
+Lifestyle suggestions
+
+Prompt:
+"Based on this report, give diet and lifestyle recommendations"
+
+6️⃣ AI Chatbot 💬 (IMPORTANT)
+Add a chatbot section
+User can ask questions like:
+“Can I eat tomato?”
+“Is milk safe for me?”
+“What should I avoid?”
+The chatbot MUST:
+Use the uploaded report as context
+Give personalized answers
+Maintain chat history in session state
+7️⃣ Visualization 📊
+Show risk level visually using:
+Bar chart or pie chart
+8️⃣ UI DESIGN REQUIREMENTS 🎨
+Clean and modern UI
+Dark theme 🌙
+Structured layout:
+
+Sections:
+
+Upload section
+Analysis results
+Recommendations
+Chatbot
+Add:
+Buttons
+Loading spinner
+Proper spacing
+🧱 CODE STRUCTURE
+
+Create modular code:
+
+main.py → Streamlit app
+utils.py → helper functions:
+extract_text(file)
+summarize(text)
+risk_analysis(text)
+generate_recommendations(text)
+chatbot(query, context)
+🔐 IMPORTANT
+
+Add disclaimer:
+
+"This AI provides general guidance only and is not a substitute for professional medical advice. Always consult a doctor."
+
+⚡ EXPECTED FLOW
+User uploads report
+Clicks "Analyze"
+System:
+Extracts text
+Generates summary
+Detects risks
+Gives recommendations
+Chatbot becomes active
+User asks questions
+AI responds based on report
+🚀 OPTIONAL (IF YOU CAN IMPROVE)
+Save chat history
+Add download report button
+Improve UI animations
+Add loading indicators
+Better error handling
+💥 FINAL OUTPUT
+
+A fully working AI Health Analyzer web app that:
+
+Reads medical reports
+Explains them in simple language
+Detects health risks
+Gives diet advice
+Lets users chat with AI
+🧠 IMPORTANT INSTRUCTIONS FOR AI
+Use clean, well-structured code
+Avoid unnecessary complexity
+Ensure all features are functional
+Handle errors properly
+Keep code modular and readable
