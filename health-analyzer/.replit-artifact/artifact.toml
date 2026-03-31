@@ -1,0 +1,12 @@
+kind = "web"
+previewPath = "/"
+title = "AI Health Analyzer"
+version = "1.0.0"
+
+[[services]]
+localPort = 5000
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "streamlit run main.py --server.port 5000 --server.address 0.0.0.0"
